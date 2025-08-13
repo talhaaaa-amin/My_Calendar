@@ -1,0 +1,34 @@
+Interview Task – React MUI Calendar Dates Application
+Scenario:
+A web application with a simple, interactive calendar view that allows user to easily see the current month, pick a date, and get a full list of all dates in the currently visible month — along with the day names.
+Requirements
+
+1. Calendar View
+   Use React and MUI libraries show full calendar.
+   Set today’s date selected by default.
+2. Date Selection
+   When a date is selected, display it in a specific format:
+   
+  
+3. Dates & Day Names List
+   Below the calendar, display dates of the currently selected month day in list.
+   For each date, set Format: (YYYY MMM D, dddd)
+   e.g.
+   (2026 January 01, Monday)
+   (2026 January 02, Monday)
+   (2026 January 03, Monday)
+4. Additional Functional Expectations
+   The calendar and date list should update instantly when a user:
+   Selects a date from the calendar
+   The layout should be responsive so it works on smaller screens.
+5. Date Selection
+   When a date is selected, display it in a specific format:
+   Format: (YYYY MMM D, dddd)
+   e.g.
+   (2026 January 01, Monday)
+   ocn-grah-fvn
+2. Date Selection
+    When a date is selected, display it in a specific format:
+    Format: (YYYY MMM D, dddd)
+    e.g.
+            (2026 January 01, Monday)

@@ -1,0 +1,69 @@
+.my-calendar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.calendar-wrapper {
+  margin-bottom: 20px;
+}
+
+.react-calendar {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+.date-info-container {
+  margin-left: 0; /* Resetting inline style */
+  font-family: "serif"; /* Keeping original font for this section */
+  text-align: center;
+  width: 100%;
+}
+
+.date-info-container h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.date-info-box {
+  max-height: 30em;
+  overflow-y: auto;
+  border: 10px solid #e0e0e0;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.date-info-box p {
+  margin: 8px 0;
+  color: #555;
+  font-size: 0.95em;
+}
+
+.date-info-box p:nth-child(odd) {
+  background-color: #f5f5f5;
+}
+
+@media (min-width: 768px) {
+  .my-calendar-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .date-info-container {
+    margin-left: 50px; /* Add margin for larger screens */
+    text-align: left;
+  }
+}
